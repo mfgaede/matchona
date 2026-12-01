@@ -167,6 +167,8 @@ Dee, Henry. "Nyasa Leaders, Christianity and African Internationalism in 1920s J
 
 <h2 id="G" class="letter-heading exclude-from-nav">G</h2>
 
+Groves, Zoë R., Anusa Daimon, Henry Dee, and Julie Weise. "Have South Africans always been hostile to migrants? Historians map a chequered history." *The Conversation*, September 15, 2026. <https://theconversation.com/have-south-africans-always-been-hostile-to-migrants-historians-map-a-chequered-history-290717>
+
 Groves, Zoë R. "'We Must Think in Terms of a Central African Nation': Collaboration Between African Nationalisms, 1944-63." *Malawi in crisis. The 1959/60 Nyasaland state of emergency and its legacy*, edited by Kings Mbacazwa Phiri, John McCracken, and Wapulumuka Mulwafu, Kachere Series, 2012, pp. 239–68. <https://search.worldcat.org/en/title/854980218>  
 
 Groves, Zoë R. *Malawian migration to Zimbabwe, 1900-1965: Tracing machona.* Palgrave Macmillan, 2020. <https://doi.org/10.1007/978-3-030-54104-0>
