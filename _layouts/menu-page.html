@@ -17,7 +17,7 @@ layout: default
             </nav>
         </div>
         <!-- Main content -->
-        <div class="col-md-9" id="content">
+        <div class="col-md-9 menu-page-content" id="content">
             {% assign current_menu_item = site.data.secondary_menu | where: "url", page.permalink | first %}
             {% if current_menu_item %}
             <div class="lang-content english"><h1 class="page-title mb-4">{{ current_menu_item.title }}</h1></div><div class="lang-content chichewa"><h1 class="page-title mb-4">{{ current_menu_item.title_chichewa | default: current_menu_item.title }}</h1></div>

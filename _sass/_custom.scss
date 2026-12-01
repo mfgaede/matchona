@@ -73,6 +73,11 @@ textarea:focus,
   line-height: 1.7;
 }
 
+/* Menu pages (Introduction, Methodology, etc.) need normal paragraph spacing */
+#content.menu-page-content > p {
+  margin-bottom: 1rem;
+}
+
 #content > p .lang-content {
   line-height: 1.7;
   white-space: pre-line; /* Respect line breaks in content */
